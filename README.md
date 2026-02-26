@@ -9,7 +9,7 @@ It simulates a real-world e-commerce front-end experience with product pages, pr
 
 ## 🌐 Live Preview
 
-[Click Here to See Preview](veyra-wear-modern-fashion-brand-website-mjgnlxneu.vercel.app)
+[Click Here to See Preview](https://veyra-wear-modern-fashion-brand-website-623nlwtuy.vercel.app/)
 
 ---
 
