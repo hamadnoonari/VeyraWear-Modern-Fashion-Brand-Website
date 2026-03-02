@@ -123,7 +123,7 @@ Through this project, I learned:
 
 ## 👨‍💻 Author
 
-Developed by Hamadullah,
+Developed by Hamadullah Noonari,
 Frontend Developer  
 
 ---
